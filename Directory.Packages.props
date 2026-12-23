@@ -20,7 +20,7 @@
     <PackageVersion Include="Google_GenerativeAI" Version="4.1.0" />
     <PackageVersion Include="Kamishibai.Hosting" Version="4.0.0" />
     <PackageVersion Include="ksemenenko.ColorThief" Version="1.1.1.4" />
-    <PackageVersion Include="LLamaSharp.Backend.Cuda12.Windows" Version="0.30.0" />
+    <PackageVersion Include="LLamaSharp.Backend.Cuda12.Windows" Version="1.1.2" />
     <PackageVersion Include="MdXaml" Version="1.27.0" />
     <PackageVersion Include="Microsoft.CodeAnalysis.NetAnalyzers" Version="11.0.101" />
     <PackageVersion Include="Microsoft.Extensions.Configuration.UserSecrets" Version="11.0.1" />
@@ -65,6 +65,6 @@
     <PackageVersion Include="xunit.runner.visualstudio" Version="3.1.5" />
     <PackageVersion Include="OpenAI" Version="2.5.0" />
     <PackageVersion Include="LLamaSharp" Version="0.30.0" />
-    <PackageVersion Include="LLamaSharp.Backend.Cpu" Version="0.30.0" />
+    <PackageVersion Include="LLamaSharp.Backend.Cpu" Version="1.1.2" />
   </ItemGroup>
 </Project>
